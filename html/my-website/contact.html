@@ -19,27 +19,29 @@
 <main>
    <section> 
     <h2>Get in Touch</h2>
-        <p> Reach me via <a href="mailto:gilbert.martin@student.moringaschool.com"> email</a>.</p>
-   </section> 
-   <section>
+        <p> Reach me via email</p>
         <form action="mailto:gilbert.martin@student.moringaschool.com" method="post" enctype="text/plain">
-            <input type="submit" value="Send Email">
-            <label> name
-                <input type="text" name="name" required>
-            </label>
-            <label> subject
-        <select name="subject" required>
+        <label> name
+            <input type="text" name="name" required>
+        </label>
+        <section>
+        <label>subject
+            <select name="subject" required>
             <option value="">Select a subject</option>
             <option value="general">General Inquiry</option>
             <option value="feedback">Feedback</option>
             <option value="support">Support Request</option>
-    </label>
+            </select>
+        </label> 
+        </section>
+        <section>   
         <label> message
         <textarea name="message" rows="5" required></textarea>
-        </form>
     </label>
+        <input type="submit" value="Send Email">
         </form>
    </section>
+   
 </main>
 
 <footer>
